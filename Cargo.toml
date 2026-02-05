@@ -1,0 +1,12 @@
+[package]
+name = "lib-prana"
+version = "0.1.0"
+edition = "2021"
+authors = ["ParyantaOS Team"]
+license = "MIT OR Apache-2.0"
+description = "AI engine (Prana) for ParyantaOS"
+repository = "https://github.com/ParyantaOS/lib-prana"
+
+[dependencies]
+lib-core = { git = "https://github.com/ParyantaOS/lib-core.git" }
+lib-objstore = { git = "https://github.com/ParyantaOS/lib-objstore.git" }
